@@ -1,0 +1,10 @@
+# Broken Example
+
+## Examples
+Broken [link](https://example.com
+
+## Docs
+- [Guide](https://example.com/guide)
+
+## Docs
+- [Another](https://example.com/another)

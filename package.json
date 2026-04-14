@@ -1,0 +1,31 @@
+{
+  "name": "llms-txt-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI that validates llms.txt structure before you publish it.",
+  "type": "module",
+  "exports": "./src/check.js",
+  "bin": {
+    "llms-txt-check": "./bin/llms-txt-check.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "llms-txt",
+    "llm",
+    "cli",
+    "markdown"
+  ],
+  "license": "MIT"
+}
